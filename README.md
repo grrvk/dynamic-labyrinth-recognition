@@ -225,7 +225,10 @@ Released under the [GNU Affero General Public License v3.0](LICENSE).
 
 ## Acknowledgements
 
-We thank the University of Cologne, Institut für Mathematikdidaktik, for the 3D
-component models, the real board photographs and video recordings, and the
-dynamic labyrinth web simulator, whose layout format and connector model this
-code follows.
+We gratefully acknowledge the Institut für Mathematikdidaktik, University of
+Cologne, for initiating this work, for contributing to its conceptualization
+based on their teaching practice with dynamic labyrinths, and for providing the
+data used in this project, including the 3D component models, board
+photographs, and video recordings, as well as for their valuable feedback
+throughout the project. The layout format and connector model follow their
+dynamic labyrinth web simulator.
