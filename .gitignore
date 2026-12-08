@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+
+# Virtual Environments
+.env/
+venv/
+*.env
+*.venv
+.env.bak
+pip-log.txt
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Qt
+*.pro.user
+*.qmake.stash
+*.pro.user.*
+build-*/
+qrc_*.cpp
+
+# CLion
+.cmake/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+compile_commands.json
+*.cmake
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# Backup and swap files
+*.bak
+*.swp
+*.swo
+*.tmp
+*.orig
+*.rej
+*.~
+
+# System files
+*.DS_Store
+Thumbs.db
+Desktop.ini
+
+# JetBrains IDEs
+.idea/
+.idea_modules/
+*.ijwb/
+*.run.xml
+
+# Testing and coverage
+.tox/
+.coverage
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Miscellaneous
+*.ipynb_checkpoints
+.cache/
+node_modules/
+.DS_Store
+
+# Results dir exclude
+dataset
+results
+formatted_results
+pipeline_results
+
+# Gen exclude
+gen/assets/**/*.obj
+gen/texture
+
+# Pipeline exclude
+pipeline/models
+pipeline/reference
+pipeline/training
+
+# General helpers
+scripts
+logging_work_docs

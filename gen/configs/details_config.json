@@ -1,0 +1,71 @@
+{
+  "general_path": "assets",
+  "data":
+  [
+    {
+      "name": "Board",
+      "mesh": "board/board.ply",
+      "idx": "B",
+      "color": [255, 231, 166],
+      "rotate": [-1.57079632679489662, 0, -1.5707963267948966]
+    },
+    {
+      "name": "Forward",
+      "mesh": "forward/forward.obj",
+      "idx": "F"
+    },
+    {
+      "name": "Start",
+      "mesh": "start/start.obj",
+      "idx": "S"
+    },
+    {
+      "name": "End",
+      "mesh": "end/end.obj",
+      "idx": "E"
+    },
+    {
+      "name": "Turn-left",
+      "mesh": "turn_left/turn_left.obj",
+      "idx": "L"
+    },
+    {
+      "name": "Turn-right",
+      "mesh": "turn_right/turn_right.obj",
+      "idx": "R"
+    },
+    {
+      "name": "Cross",
+      "mesh": "cross/cross.obj",
+      "idx": "C"
+    },
+    {
+      "name": "Branch-left",
+      "mesh": "branch_left/branch_left.obj",
+      "idx": "BL"
+    },
+    {
+      "name": "Branch-right",
+      "mesh": "branch_right/branch_right.obj",
+      "idx": "BR"
+    },
+    {
+      "name": "FlipFlop-right",
+      "mesh": "flipflop_right/flipflop_right.obj",
+      "idx": "FFR"
+    },
+    {
+      "name": "TripleSwitch-left",
+      "mesh": "triple_switch/triple_switch.obj",
+      "idx": "TS"
+    },
+    {
+      "name": "Clock",
+      "mesh": "clock/clock.obj",
+      "idx": "CL"
+    }
+  ],
+  "labels2id": {"F": 1, "S":  1, "E": 1, "L":  2, "R": 2, "C": 3, "BL": 4, "BR":  4, "FFR": 5, "TS":  6, "CL":  7},
+  "id2labels": {"0": "Forward", "1": "Turn", "2": "Cross", "3": "Branch", "4": "FlipFlop", "5": "TripleSwitch", "6": "Clock"},
+  "labelsOfBigShapes": ["FFR", "TS", "CL"]
+}

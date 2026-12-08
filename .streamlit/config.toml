@@ -1,0 +1,29 @@
+# Theme for the board-recognition wizard (pipeline/interface.py): "moss and
+# chestnut". Pale sage page, a chestnut step rail, moss for the current step
+# and the chosen option, Young Serif titles over Figtree text. Status colours
+# on the board images (amber to check, moss checked, green fits, red clashes)
+# live in wizard/render.py; layout CSS in wizard/app.py.
+
+[theme]
+base = "light"
+primaryColor = "#6E7F3E"
+backgroundColor = "#E6E8DD"
+secondaryBackgroundColor = "#DCE0CF"
+textColor = "#2C2A22"
+borderColor = "#D2D4C3"
+linkColor = "#6E7F3E"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap, sans-serif"
+headingFont = "Young Serif:https://fonts.googleapis.com/css2?family=Young+Serif&display=swap, serif"
+headingFontWeights = [400, 400, 400]
+baseRadius = "12px"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#5B3423"
+secondaryBackgroundColor = "#6E4430"
+textColor = "#F1E6DA"
+primaryColor = "#6E7F3E"
+borderColor = "#7A4C38"
+
+[client]
+toolbarMode = "minimal"

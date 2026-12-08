@@ -1,0 +1,31 @@
+{
+  "version": "0.3",
+  "prefs": {
+        "mouseactions": "dnd",
+        "show_bauen": 1,
+        "show_auswaehlen": 1,
+        "show_verschieben": 1,
+        "show_einfaerben": 1,
+        "show_rollen": 1,
+        "show_pausieren": 1,
+        "show_multistart": 1,
+        "show_einstellungen": 1,
+        "show_hilfe": 1,
+        "show_save_load": 1,
+        "bw": "17",
+        "bh": "14",
+        "factor": "x1",
+        "board_color": "grau",
+        "ball_number": "unlimited",
+        "speed": "3",
+        "text": "ein",
+        "zaehler_label": "ein",
+        "sound": "aus",
+        "name": "",
+        "beschreibung": "",
+        "pattern": null
+    },
+    "pieces": null,
+    "visibilities": 1,
+    "quantities": {}
+}
