@@ -1,5 +1,5 @@
 [project]
-name = "labyrinth-matcher-core"
+name = "dynamic-labyrinth-recognition"
 version = "0.1.0"
 description = "Dynamic labyrinth detection, analysis and matching"
 readme = "README.md"

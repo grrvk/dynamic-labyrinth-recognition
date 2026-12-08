@@ -1,4 +1,4 @@
-<h1 align="center">Labyrinth Matcher Core</h1>
+<h1 align="center">Dynamic Labyrinth Recognition</h1>
 
 <p align="center">
   <b>From a photo of a dynamic-labyrinth board to a playable layout file</b>
